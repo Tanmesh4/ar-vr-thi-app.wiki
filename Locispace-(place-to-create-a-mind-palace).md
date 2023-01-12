@@ -4,6 +4,6 @@
 
 
 ## Team Members
-Tanmesh Shah
-Benedikt Schramm
+Tanmesh Shah,
+Benedikt Schramm,
 Tilak Kamkar 
