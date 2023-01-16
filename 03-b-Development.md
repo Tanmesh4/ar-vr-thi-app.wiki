@@ -1,6 +1,8 @@
 # Development
 
 Through the development of their own software snippets the team was able to create meaningful interactions and achieve functionality according to the concept.
+
+## Architectural Diagram
 ![ar-vr-thi-app](https://user-images.githubusercontent.com/49235802/212754782-46c56e0d-34c2-43e5-89ad-69686ae43b95.jpg)
 
 
