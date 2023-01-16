@@ -3,6 +3,9 @@
 To understand the potential users further, the team created personas according to the expected target group. By doing this, the empathy towards them was increased and potential ideas of how to solve their problems started appearing. 
 Two personas were created in order to have a broad view on the user base. You can find and review them in the appendix.
 
+<img width="5429" alt="Personas" src="https://user-images.githubusercontent.com/49235802/212753934-66b04cd6-6e4b-4d8e-afe4-b3a6c13fe9ec.png">
+
+
 ## Ideation
 The ideation phase was based on the initial session in the large team. From there the team took direction and thought various possibilities to solve the given problem through. In the appendix -> ideation a lot of the material form this phase can be viewed.
 
@@ -22,3 +25,5 @@ These two storyboards gave a good indication on which operations will be perform
 
 ## Moodboard & design guide
 A simple mood board and design guide were created in order to give guidance when creating the user interface. Primary and secondary colors were defined here, as well as font types for different functions.
+<img width="3882" alt="MoodBoard and Styleguide" src="https://user-images.githubusercontent.com/49235802/212753987-fcd95997-84b1-4c9e-b75d-6dd48e32d921.png">
+
