@@ -38,3 +38,6 @@ Just to name a few of them:
 * assets should have a label to look up what they stand for
 * clicked buttons should be grayed out
 * building progress should be visible
+<img width="993" alt="Screenshot 2023-01-17 at 1 11 54 AM" src="https://user-images.githubusercontent.com/49235802/212754897-897bb6b0-4cc6-4fe4-a3de-da569395cbfc.png">
+<img width="1052" alt="Screenshot 2023-01-17 at 1 12 31 AM" src="https://user-images.githubusercontent.com/49235802/212754961-a4e0142d-a9d7-4d30-8454-2c5df487258d.png">
+
