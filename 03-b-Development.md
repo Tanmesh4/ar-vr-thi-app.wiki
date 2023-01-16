@@ -1,6 +1,8 @@
 # Development
 
 Through the development of their own software snippets the team was able to create meaningful interactions and achieve functionality according to the concept.
+![ar-vr-thi-app](https://user-images.githubusercontent.com/49235802/212754782-46c56e0d-34c2-43e5-89ad-69686ae43b95.jpg)
+
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f641b4e6-7fff-8983-040d-b119e3159d83"><h2 dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:18pt;margin-bottom:6pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Classes and Functions</span></h2><div dir="ltr" style="margin-left:0pt;" align="left">
 
