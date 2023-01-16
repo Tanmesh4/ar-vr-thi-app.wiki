@@ -18,3 +18,5 @@ On proceeding with the equation selection, the user is given the choice of asset
 ## Final Interaction
 The user continues to collect the assets for each term in the equation. In the final phase, the user can move and place the assets as he desires. Even if the user forgets the symbolism of the asset, he can hover over the asset to get the tooltip of information. For eg: the user hovers over the dwarf asset to learn “Half-> ½  Dwarf”.
 Once he is satisfied with the positioning and placement of the asset, he then memorizes and saves the progress.
+
+<img width="1116" alt="Screenshot 2023-01-17 at 1 05 34 AM" src="https://user-images.githubusercontent.com/49235802/212754157-5766045b-b66f-4589-85bf-069e53dda8b9.png">
