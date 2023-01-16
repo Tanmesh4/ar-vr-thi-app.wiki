@@ -29,12 +29,12 @@ Direct feedback on multiple topics was gained and can be viewed in the attached 
 Some misunderstandings and improvements were collected and are also visible in the above mentioned clustering.
 The learning method seems to be more effective as all locispace users were in large parts able to reproduce in contrast to only 1 traditional learner
 Some vague ideas for future improvement were found
-I## nsights
+## Insights
 The most important insight is, that the main task of building a mind palace in acceptable time is already possible and was quite easy to achieve for the testers. There is some criticism related to the limited possibilities of the MVP which will disappear on its own with further iterations. 
 Also, a lot of smaller problems with the UI, environment and controls were found that were mostly ironed out in the remaining time. These are too numerous to name, so please take a look at the appendix for further information. Green boxes in the respective presentation are positive, red ones stand for current dealbreakers and grey ones are opportunity areas for further improvement.
 Just to name a few of them:
-size of some assets need adjustment
-assets for operator signs should be added
-assets should have a label to look up what they stand for
-clicked buttons should be grayed out
-building progress should be visible
+* size of some assets need adjustment
+* assets for operator signs should be added
+* assets should have a label to look up what they stand for
+* clicked buttons should be grayed out
+* building progress should be visible
