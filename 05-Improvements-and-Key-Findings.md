@@ -5,6 +5,8 @@ The usability study showed some room for improvement in details. In order to imp
 * Created a larger environment that also includes the kitchen, a bedroom, a hallway and assets like an AC, bed, chair, etc. 
 * Added (potentially interactive in the future) labels for the individual loci spaces (rooms)
 * new floorplan and interior of the new bedroom
+![Screenshot 2023-01-10 150219](https://user-images.githubusercontent.com/49235802/212755194-be397bdc-266c-4173-be33-2a4f86f944e5.png)
+
 ## UI
 * Revised the UI completely and made it more readable and appealing.
 * The user wanted the equation to be visible all the time, which is addressed by the bifurcation of Canvas into the equation panel.
@@ -12,6 +14,8 @@ The usability study showed some room for improvement in details. In order to imp
 * Added assets for arithmetic modifiers which were not present before.
 * Added a progress bar to visualize the progression of a mind palace.
 * old (left) and new (right) canvas UI in comparison
+![Screenshot 2023-01-10 144116](https://user-images.githubusercontent.com/49235802/212755159-5abdb92e-9371-4dd1-9fce-643114d5388e.png)
+
 
 ## Exterior
 * Visual adjustments of the sky.
@@ -20,6 +24,8 @@ The usability study showed some room for improvement in details. In order to imp
 * Introduced locomotion using the controllers thumbsticks. This was made necessary because the users expressed the wish to move longer distances and the addition of a bigger environment.
 * Added thumbnails and a deletion possibility to the assets.
 * Resolved known controller bugs.
+![Screenshot 2023-01-10 145748](https://user-images.githubusercontent.com/49235802/212755100-6c9c3171-b63c-433d-8a30-beee5238fd59.png)
+
 
 # Key findings
 1. We found out the project works and it has a potential, can be scalable maybe learning other concepts too be it history or language learning.
